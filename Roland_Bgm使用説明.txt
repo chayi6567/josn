@@ -1,0 +1,8 @@
+取り付け方法:
+
+Copy the audio files to the local Steam folder for Limbus Company. The path is as follows:
+
+Steam\steamapps\common\Limbus Company\LimbusCompany_Data\StreamingAssets\Assets\Sound\FMODBuilds\Desktop
+The method to uninstall is as follows：
+
+Just verify the LimbusCompany files in Steam, and manually delete BGM_Default_S7_3.strings.bank
